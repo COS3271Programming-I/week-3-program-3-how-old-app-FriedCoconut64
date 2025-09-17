@@ -1,0 +1,31 @@
+package myMain;
+
+import java.util.Scanner;
+
+public class MainClass {
+
+    static Scanner userinput = new Scanner(System.in);
+
+    public static void main(String[] args)
+
+    {
+
+                int s;
+
+                System.out.print("How old are you?");
+
+                s = userinput.nextInt();
+
+                s += 5;
+
+                System.out.println("In 5 years you will be " + s + " years old.");
+                
+                boolean isTeenager = (s - 5 >= 13) && (s - 5 <= 19);
+
+                System.out.println("It is " + isTeenager + " that you are a teenager");
+
+                System.out.println("I am such a smart computer.");
+
+    }
+
+}
